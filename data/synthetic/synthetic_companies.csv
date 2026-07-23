@@ -1,0 +1,51 @@
+company_id,company_name,registration_number,jurisdiction,incorporation_date,registered_address,status,is_shell,director_id
+company_1,Das Consulting Holdings Ltd,REG-5116-ZW,British Virgin Islands,2025-08-05,"504 Market Road, Mumbai",active,True,person_1
+company_2,Mehta Capital Holdings Ltd,REG-5167-MX,Cayman Islands,2025-12-05,"504 Market Road, Mumbai",active,True,person_1
+company_3,Mehta Ventures Holdings Ltd,REG-0297-ZU,Cayman Islands,2025-09-14,"504 Market Road, Mumbai",active,True,person_1
+company_4,Das Consulting Holdings Ltd,REG-5288-EA,Cayman Islands,2026-01-08,"504 Market Road, Mumbai",active,True,person_1
+company_5,Rao Exports Holdings Ltd,REG-2633-AI,Cayman Islands,2026-01-18,"504 Market Road, Mumbai",active,True,person_1
+company_6,Iyer Exports Holdings Ltd,REG-5486-EB,Cayman Islands,2025-10-18,"504 Market Road, Mumbai",active,True,person_1
+company_7,Das Consulting Holdings Ltd,REG-9868-ER,British Virgin Islands,2025-11-03,"649 Market Road, Mumbai",active,True,person_1
+company_8,Sharma Capital Holdings Ltd,REG-2902-FE,Cayman Islands,2025-12-17,"649 Market Road, Mumbai",active,True,person_1
+company_9,Rao Exports Holdings Ltd,REG-0588-RP,Mauritius,2026-01-10,"649 Market Road, Mumbai",active,True,person_1
+company_10,Sharma Ventures Holdings Ltd,REG-3401-QO,Cayman Islands,2025-12-26,"649 Market Road, Mumbai",active,True,person_1
+company_11,Rao Capital Holdings Ltd,REG-5989-QG,British Virgin Islands,2025-08-12,"649 Market Road, Mumbai",active,True,person_1
+company_12,Das Exports Holdings Ltd,REG-3848-GO,British Virgin Islands,2025-11-28,"293 Market Road, Mumbai",active,True,person_1
+company_13,Das Trading Holdings Ltd,REG-1361-GV,Cayman Islands,2025-11-13,"436 Market Road, Mumbai",active,True,person_5
+company_14,Nair Ventures Holdings Ltd,REG-4273-XD,Mauritius,2025-09-13,"812 Market Road, Mumbai",active,True,person_5
+company_15,Iyer Ventures Holdings Ltd,REG-6865-NG,Mauritius,2025-09-15,"916 Market Road, Mumbai",active,True,person_17
+company_16,Sharma Trading Holdings Ltd,REG-8770-MK,Mauritius,2022-07-10,"336 Market Road, Mumbai",active,True,person_4
+company_17,Rao Holdings Holdings Ltd,REG-3114-IB,British Virgin Islands,2024-03-01,"648 Market Road, Mumbai",active,True,person_11
+company_18,Kapoor Capital Holdings Ltd,REG-2889-PW,Cayman Islands,2023-02-26,"286 Market Road, Mumbai",active,True,person_6
+company_19,Mehta Capital Holdings Ltd,REG-1401-ZI,Mauritius,2019-01-24,"101 Market Road, Mumbai",active,True,person_10
+company_20,Kapoor Holdings Holdings Ltd,REG-7058-NI,Cayman Islands,2019-03-02,"632 Market Road, Mumbai",active,True,person_9
+company_21,Iyer Holdings Holdings Ltd,REG-2402-GJ,British Virgin Islands,2024-04-30,"142 Market Road, Mumbai",active,True,person_3
+company_22,Kapoor Capital Holdings Ltd,REG-8245-ZA,British Virgin Islands,2020-09-23,"322 Market Road, Mumbai",active,True,person_18
+company_23,Iyer Exports Holdings Ltd,REG-7371-VU,Mauritius,2018-08-17,"47 Market Road, Mumbai",active,True,person_2
+company_24,Menon Exports Holdings Ltd,REG-4335-GW,Mauritius,2024-07-17,"682 Market Road, Mumbai",active,True,person_17
+company_25,Nair Holdings Holdings Ltd,REG-2014-NF,British Virgin Islands,2022-12-16,"661 Market Road, Mumbai",active,True,person_6
+company_26,Kapoor Exports Holdings Ltd,REG-3407-FF,Cayman Islands,2024-02-04,"96 Market Road, Mumbai",active,True,person_14
+company_27,Nair Trading Holdings Ltd,REG-8530-JG,Mauritius,2021-05-16,"466 Market Road, Mumbai",active,True,person_2
+company_28,Menon Holdings Holdings Ltd,REG-7483-HQ,Mauritius,2022-03-07,"197 Market Road, Mumbai",active,True,person_2
+company_29,Mehta Capital Holdings Ltd,REG-9060-JJ,Cayman Islands,2019-06-05,"103 Market Road, Mumbai",active,True,person_10
+company_30,Mehta Consulting Holdings Ltd,REG-9657-EJ,British Virgin Islands,2024-12-26,"248 Market Road, Mumbai",active,True,person_4
+company_31,Menon Consulting Holdings Ltd,REG-8288-SZ,British Virgin Islands,2018-11-29,"643 Market Road, Mumbai",active,True,person_6
+company_32,Rao Holdings Holdings Ltd,REG-0251-MO,Cayman Islands,2020-12-30,"856 Market Road, Mumbai",active,True,person_20
+company_33,Iyer Capital Holdings Ltd,REG-4071-XQ,British Virgin Islands,2024-05-18,"61 Market Road, Mumbai",active,True,person_2
+company_34,Das Trading Holdings Ltd,REG-1433-HX,British Virgin Islands,2019-02-28,"104 Market Road, Mumbai",active,True,person_18
+company_35,Rao Capital Holdings Ltd,REG-4093-CT,British Virgin Islands,2022-09-16,"481 Market Road, Mumbai",active,True,person_17
+company_36,Mehta Holdings Holdings Ltd,REG-7074-VD,Cayman Islands,2021-10-31,"349 Market Road, Mumbai",active,True,person_10
+company_37,Kapoor Capital Holdings Ltd,REG-7718-GJ,British Virgin Islands,2021-09-06,"232 Market Road, Mumbai",active,True,person_17
+company_38,Kapoor Capital Holdings Ltd,REG-1874-MG,Cayman Islands,2018-08-13,"968 Market Road, Mumbai",active,True,person_17
+company_39,Mehta Consulting Pvt Ltd,REG-8452-TU,India,2019-06-07,"86 Market Road, Mumbai",active,False,person_20
+company_40,Iyer Capital Pvt Ltd,REG-7602-AP,UAE,2022-07-07,"296 Market Road, Mumbai",active,False,person_5
+company_41,Mehta Capital Pvt Ltd,REG-5651-KA,UAE,2021-10-21,"471 Market Road, Mumbai",active,False,person_14
+company_42,Rao Ventures Pvt Ltd,REG-0445-CM,Singapore,2022-11-20,"778 Market Road, Mumbai",active,False,person_12
+company_43,Nair Capital Pvt Ltd,REG-4041-BV,Singapore,2019-04-11,"900 Market Road, Mumbai",active,False,person_20
+company_44,Kapoor Capital Pvt Ltd,REG-8535-ZN,Singapore,2021-03-20,"660 Market Road, Mumbai",active,False,person_6
+company_45,Iyer Consulting Pvt Ltd,REG-1067-TY,India,2024-08-19,"841 Market Road, Mumbai",active,False,person_14
+company_46,Sharma Exports Pvt Ltd,REG-2276-KJ,India,2023-11-12,"669 Market Road, Mumbai",active,False,person_11
+company_47,Iyer Trading Pvt Ltd,REG-7861-FU,Singapore,2022-12-22,"271 Market Road, Mumbai",active,False,person_10
+company_48,Das Exports Pvt Ltd,REG-3757-NE,India,2024-01-13,"86 Market Road, Mumbai",active,False,person_8
+company_49,Mehta Trading Pvt Ltd,REG-8153-LI,UAE,2019-06-09,"207 Market Road, Mumbai",active,False,person_9
+company_50,Menon Capital Pvt Ltd,REG-8364-KY,UAE,2023-01-18,"216 Market Road, Mumbai",active,False,person_2
